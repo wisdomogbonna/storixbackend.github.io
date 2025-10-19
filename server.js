@@ -44,12 +44,12 @@ app.use(session({
 const upload = multer({ dest: path.join(__dirname, '/public/uploads/') });
 
 // ===== MODELS =====
-const User = require('./models/User');
-const Story = require('./models/Story');
-const Episode = require('./models/Episode');
-const Visit = require('./models/Visit');
-const Ad = require('./models/Ad');
-const Payment = require('./models/Payment');
+const User = require('./User');
+const Story = require('./Story');
+const Episode = require('./Episode');
+const Visit = require('./Visit');
+const Ad = require('./Ad');
+const Payment = require('./Payment');
 
 // ===== UTILITIES =====
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
